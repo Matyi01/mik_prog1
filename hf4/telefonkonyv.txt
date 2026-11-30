@@ -1,0 +1,5 @@
+Kiss Janos	+36301234567	kiss.janos@example.com
+Nagy Anna	+36209876543	nagy.anna@example.com
+Szabo Peter	+36705551234	szabo.peter@example.com
+Toth Eszter	+36301112233	toth.eszter@example.com
+Horvath Gabor	+36204445566	horvath.gabor@example.com
