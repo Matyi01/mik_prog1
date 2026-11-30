@@ -40,20 +40,28 @@ int versenyzoBeolvas(const char *fajlnev, Versenyzo v[]);
 void versenyeztet(Versenyzo v[], int db);
 void rendez(Versenyzo v[], int db);
 void versenyzoListaz(Versenyzo v[], int db, int minPont);
-void parosatlanKiir(const char *fajlnev, Versenyzo v[], int db);
+void paratlanKiir(const char *fajlnev, Versenyzo v[], int db);
 
 void feladat1();
 void feladat2();
 void feladat3();
-void feladat4();
 
 int main()
 {
 
-    // feladat1();
-    // feladat2();
-    // feladat3();
-    // feladat4();
+    printf("=== 1. FELADAT ===\n");
+    feladat1();
+
+    printf("\n=== 2. FELADAT ===\n");
+    feladat2();
+
+    printf("\n=== 3. FELADAT ===\n");
+    feladat3();
+
+    printf("\n=== 4. FELADAT ===\n");
+    feladat4();
+
+    printf("\n=== 5. FELADAT ===\n");
     feladat5();
 
     return 0;
@@ -530,7 +538,7 @@ void feladat5()
     printf("\nLegalabb %d pontot elerok:\n", x);
     versenyzoListaz(versenyzok, db, x);
 
-    parosatlanKiir("kimenet.txt", versenyzok, db);
+    paratlanKiir("kimenet.txt", versenyzok, db);
 }
 
 // Beolvasas fajlbol (Nev \t orszag), visszaadja a versenyzok szamat
@@ -614,8 +622,8 @@ void versenyzoListaz(Versenyzo v[], int db, int minPont)
         printf("Nincs ilyen versenyzo!\n");
 }
 
-// Kimeneti fajlba irja a parosatlan pontszamuak osszes adatat (helyezessel)
-void parosatlanKiir(const char *fajlnev, Versenyzo v[], int db)
+// Kimeneti fajlba irja a paratlan pontszamuak osszes adatat (helyezessel)
+void paratlanKiir(const char *fajlnev, Versenyzo v[], int db)
 {
     FILE *fajl = fopen(fajlnev, "w");
     if (fajl == NULL)
