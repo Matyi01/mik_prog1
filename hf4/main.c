@@ -53,7 +53,8 @@ int main()
     // feladat1();
     // feladat2();
     // feladat3();
-    feladat4();
+    // feladat4();
+    feladat5();
 
     return 0;
 }
@@ -635,5 +636,5 @@ void parosatlanKiir(const char *fajlnev, Versenyzo v[], int db)
     }
 
     fclose(fajl);
-    printf("\nParosatlan pontszamu versenyzok (%d fo) kiirva: %s\n", darab, fajlnev);
+    printf("\nParatlan pontszamu versenyzok (%d fo) kiirva: %s\n", darab, fajlnev);
 }
