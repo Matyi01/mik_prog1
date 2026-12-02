@@ -1,0 +1,10 @@
+Név: Harry	Ház: Griffendél	Évfolyam: 5	Érdemjegy: 1
+Név: Hermione	Ház: Griffendél	Évfolyam: 5	Érdemjegy: 4
+Név: Ron	Ház: Griffendél	Évfolyam: 4	Érdemjegy: 2
+Név: Cedric	Ház: Hugrabug	Évfolyam: 6	Érdemjegy: 6
+Név: Nymphadora	Ház: Hugrabug	Évfolyam: 3	Érdemjegy: 3
+Név: Luna	Ház: Hollóhát	Évfolyam: 4	Érdemjegy: 6
+Név: Cho	Ház: Hollóhát	Évfolyam: 6	Érdemjegy: 3
+Név: Draco	Ház: Mardekár	Évfolyam: 5	Érdemjegy: 5
+Név: Pansy	Ház: Mardekár	Évfolyam: 5	Érdemjegy: 6
+Név: Marcus Flint	Ház: Mardekár	Évfolyam: 7	Érdemjegy: 4

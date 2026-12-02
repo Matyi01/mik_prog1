@@ -1,0 +1,10 @@
+Harry	Griffendél	5
+Hermione	Griffendél	5
+Ron	Griffendél	4
+Cedric	Hugrabug	6
+Nymphadora	Hugrabug	3
+Luna	Hollóhát	4
+Cho	Hollóhát	6
+Draco	Mardekár	5
+Pansy	Mardekár	5
+Marcus Flint	Mardekár	7
